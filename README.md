@@ -466,6 +466,8 @@ cd playground && npm run lint && npx next typegen && npx tsc --noEmit -p .
 
 The API tests run TypeSafe's example requests and the official SDK against your local server. [PLAN.md](PLAN.md) is the research plan: what we have learned, the rules every experiment follows, and one line per round. The full log (every experiment, the criteria set before it ran, and how it came out) is at the git tag `research-archive-2026-09-24`.
 
+If you work on Kev with a coding agent, [AGENTS.md](AGENTS.md) holds the commands and the rules the agent loads at the start of every session (`CLAUDE.md` includes it). The long reference, with the full command flags, the frozen suites, the Modal and release procedures and measured numbers, is [docs/agents-reference.md](docs/agents-reference.md); open the section you need.
+
 <details>
 <summary>Previous generation (Qwen3) and the prototype</summary>
 
